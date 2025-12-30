@@ -1,0 +1,41 @@
+body {
+    background: transparent;
+}
+
+#newsletter {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    padding: 50px;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.4);
+    text-align: center;
+    color: white;
+    box-sizing: border-box;
+}
+
+.subscribe-form {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.input-field {
+    margin: 5px;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    font-size: 15px;
+    color: white;
+}
+
+button {
+    background-color: #004b4f;
+    color: white;
+    border-radius: 10px;
+    padding: 20px;
+    cursor: pointer;
+}

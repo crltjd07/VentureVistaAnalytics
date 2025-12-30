@@ -1,0 +1,27 @@
+<header>
+            <a href="/Home Page/VVAnalytics_Homepage.html">
+                <h2 class="companyname">VentureVista Analytics</h2>
+            </a>
+            
+            <nav>
+                <a href="/Home Page/VVAnalytics_Homepage.html">Home</a>
+                <a href="/Contacts Page/VVAnalytics_Contacts.html">Contacts</a>
+
+                <div class="dropdown">
+                    <a href="#FAQs">FAQs <span class="arrow">&#9660;</span></a>
+                    <li class="dropdown-options">
+                        <a href="/FAQs Pages/VVAnalytics_FAQs_1.html">What is VentureVista?</a>
+                        <a href="/FAQs Pages/VVAnalytics_FAQs_2.html">Services Offered</a>
+                        <a href="/FAQs Pages/VVAnalytics_FAQs_3.html">Terms and Conditions</a>
+                    </li>
+                </div>
+
+                <a href="/Login_Signup Page/VVAnalytics_SignUp.html">
+                    <button class="signup">Sign Up</button>
+                </a>
+                <a href="/Dashboard/VVAnalytics_Dashboard.html" class="profile">
+                    <img src="/_img/blank-profile.webp" class="blank-profile">
+                </a>
+                <a href="/Home Page/VVAnalytics_Homepage.html"><b>vvanalytics.org.ph</b></a>
+            </nav>
+        </header>

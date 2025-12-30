@@ -1,0 +1,172 @@
+body {
+    background: url("http://getwallpapers.com/wallpaper/full/4/0/2/397693.jpg");
+    background-size: cover;
+    background-repeat: no repeat;
+    background-attachment: fixed;
+}
+
+.nav-button .btn{
+    width: 130px;
+    height: 40px;
+    font-weight: 500;
+    background: whitesmoke;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+#registerbtn{
+    margin-left: 10px;
+}
+
+#signinbtn {
+    margin-right: 10px;
+}
+
+.btn {
+    background: whitesmoke;
+}
+
+.btn:hover {
+    background: gray;
+}
+
+.form-box {
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start;
+    width: 80%;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.register-container,
+.login-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.answer-form-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 85%; 
+    margin: 0 auto; 
+    align-items: center; 
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.name-container {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+}
+
+.top {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.top span {
+    color: white;
+    font-size: medium;
+}
+
+header {
+    color: white;
+    font-size: 25px;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.input-box {
+    width: 100%;
+}
+
+input[placeholder="Username"],
+input[placeholder="Password"] {
+    margin-bottom: 15px;
+}
+
+#option {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    color: black;
+    font-size: 15px;
+    appearance: none;
+    outline: none;
+}
+
+#option {
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns%3D%27http://www.w3.org/2000/svg%27 width%3D%2712%27 height%3D%278%27 viewBox%3D%270 0 12 8%27%3E%3Cpath fill%3D%27%23666%27 d%3D%27M0 0l6 6 6-6z%27/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 5px center;
+    background-size: 12px 8px;
+    width: 103%;
+    margin-bottom: 15px;
+}
+
+#option:hover {
+    background: rgba(255, 255, 255, 0.1); 
+}
+
+
+.input-field {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    color: black;
+    font-size: 15px;
+}
+
+.input-field:hover {
+    background: rgba(255, 255, 255, 0.0);
+}
+
+.input-box.submit-box {
+    display: flex;
+    justify-content: center;
+}
+
+.submit {
+    width: 50%;
+    padding: 10px;
+    background: #4CAF50; 
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit:hover {
+    background: #45a049;
+}
+
+.con {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.con label a {
+    color: white;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.con label a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,132 @@
+/*Modifies entire Webpage*/
+
+#content1_0,
+#content1_1, 
+#content2, 
+#content3, 
+#content4, 
+#content5 {
+    border-radius: 20px;
+    overflow-wrap: break-word;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/*TOP Section*/
+
+.homebuttons {
+    padding: 10px;
+}
+
+#top {
+    background-image: url(/_img/header_home.jpg);
+    width: fit-content;
+    background-repeat: no-repeat;
+    padding-top: 125px;
+}
+
+@media (max-width: 723px) {
+    #top {
+        padding-top: 80px;
+       
+    }
+}
+
+.column  {
+    margin-left: 15px;
+    margin-right: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+#content1_0{
+    text-align: center;
+    width: 40%;
+    background-color: #1a1f26;
+    color: white;
+    padding: 50px;
+}
+
+#content1_1 {
+    text-align: center;
+    background-color: #303845;
+    color: white;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    padding: 50px;
+}
+
+#content1_1-1 {
+    width: 40%;
+}
+
+#content1_1-2 {
+    width: 60%;
+}
+
+#content1_1-2top {
+    align-items: center;
+    gap: 30px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.social-logos {
+    height: 30px;
+    width: 30px;
+}
+
+#content1_1-2 a {
+    padding: 10px;
+}
+
+/*MID Section*/
+
+#mid {
+    margin-top: 20px;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+#content2 {
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: rgba(255, 255, 255, 0.1);;
+    color: white;
+    padding: 50px;
+}
+
+#content3 {
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: rgba(255, 255, 255, 0.1);;
+    color: white;
+    padding: 15px;
+}
+
+#content4 {
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: rgba(255, 255, 255, 0.1);;
+    color: white;
+    padding: 50px;
+}
+
+#content5 {
+    background-color: #1a1f26;
+    color: white;
+    display: flex;
+    gap: 15px;
+    padding: 50px;
+}
+
+#content5left,
+#content5right {
+   margin: auto;
+}
+
+#contactbutton2_2 {
+    font-size: medium;
+    padding: 15px;
+}

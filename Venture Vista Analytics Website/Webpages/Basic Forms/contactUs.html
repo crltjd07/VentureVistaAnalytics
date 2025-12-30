@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <link rel="stylesheet" href="/styles.css">
+        <link rel="stylesheet" href="/Basic Forms/contactUs.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+    </head>
+
+    <body>
+
+        <form id="contactUs-container">
+            <h2>Connect With Us!</h2><br>
+
+            <label><small><b>Name</b></small></label>
+            <input type="text" class="input-field" minlength="3" maxlength="30" required><br>
+
+            <label><small><b>Email Address</b></small></label>
+            <input type="email" class="input-field" required><br>
+            
+            <label><small><b>Comments / Inquiries</b></small></label>
+            <textarea type="text" id="comments" class="input-field" minlength="20" maxlength="2000" required></textarea><br>
+                
+                <small>
+                    <b>Important Notice</b>
+                    <p>By proceeding to the next step, you hereby acknowledge and consent to the collection and use of your personal information, including but not limited to your name, email address, and other details required.</p>
+                    <p>Your information will be stored securely and will only be used in accordance with our privacy policy. If you have any concerns about how your data is handled, please review our<a href="#privacy-policy"><b><i><u>Privacy Policy</u></i></b></a>before continuing.</p>
+                    <p>Do you agree to the terms above?</p>
+                    <input type="checkbox" id="agree" required> I agree to the terms and conditions
+                </small><br>
+
+            <input type="submit" class="submit" value="Submit" required><br>
+        </form>
+
+    </body>
+</html>

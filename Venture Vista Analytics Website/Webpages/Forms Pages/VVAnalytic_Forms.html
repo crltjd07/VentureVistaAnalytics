@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>form</title>
+    <link rel="stylesheet" href="/Forms Pages/styles.css">
+</head>
+<body>
+    
+    <div class="nav-button">
+        <button class="btn" id="signinbtn" onclick="login()">Sign In</button>
+        <button class="btn" id="registerbtn" onclick="register()">Sign Up</button>
+    </div>
+
+    <div class="form-box">
+
+        <div class="login-container" id="login" style="display: none;">
+            <div class="top">
+                <span>Don't have an account yet? <a href="#" onclick="register()">Sign Up</a></span>
+                <header>Login</header>
+            </div>
+
+            <div class="answer-form-box">
+                <div class="input-box">
+                    <input type="text" class="input-field" placeholder="Username">
+                </div>
+
+                <div class="input-box">
+                    <input type="password" class="input-field" placeholder="Password">
+                </div>
+
+                <div class="input-box submit-box">
+                    <input type="submit" class="submit" value="Sign In">
+                </div>
+
+                <div class="con">
+                    <label><a href="#">Forgot Password?</a></label>
+                </div>
+            </div>
+        </div>
+
+        <div class="register-container" id="register" style="display: none;">
+            <div class="top">
+                <span>Already have an account? <a href="#" onclick="login()">Login</a></span>
+                <header>Sign Up</header>
+            </div>
+
+            <div class="answer-form-box">
+                <div class="name-container">
+                    <div class="input-box">
+                        <input type="text" class="input-field" placeholder="Last Name">
+                    </div>
+
+                    <div class="input-box">
+                        <input type="text" class="input-field" placeholder="Given Name">
+                    </div>
+
+                    <div class="input-box">
+                        <input type="text" class="input-field" placeholder="Middle Name">
+                    </div>
+                </div>
+
+                <div class="input-box">
+                    <input type="text" class="input-field" placeholder="Email">
+                </div>
+
+                <div class="input-box">
+                    <input type="text" class="input-field" placeholder="Username">
+                </div>
+
+                <div class="input-box">
+                    <input type="password" class="input-field" placeholder="Password">
+                </div>
+
+                <div class="input-box">
+                    <label>Date of Birth</label>
+                    <input type="date" class="input-field">
+                </div>
+
+                <div class="input-box">
+                    <label>Country of Birth</label>
+                    <select id="option">
+                        <option value="disabled selected">Select Country</option>
+                        <option>Afghanistan</option>
+                        <option>Albania</option>
+                        <option>Algeria</option>
+                        <option>Andorra</option>
+                        <option>Angola</option>
+                        <option>Antigua and Barbuda</option>
+                        <option>Argentina</option>
+                        <option>Armenia</option>
+                        <option>Australia</option>
+                        <option>Austria</option>
+                        <option>Azerbaijan</option>
+                        <option>Bahamas</option>
+                        <option>Bahrain</option>
+                        <option>Bangladesh</option>
+                        <option>Barbados</option>
+                        <option>Belarus</option>
+                        <option>Belgium</option>
+                        <option>Belize</option>
+                        <option>Benin</option>
+                        <option>Bhutan</option>
+                        <option>Bolivia</option>
+                        <option>Bosnia and Herzegovina</option>
+                        <option>Botswana</option>
+                        <option>Brazil</option>
+                        <option>Brunei</option>
+                        <option>Bulgaria</option>
+                        <option>Burkina Faso</option>
+                        <option>Burundi</option>
+                        <option>Cabo Verde</option>
+                        <option>Cambodia</option>
+                        <option>Cameroon</option>
+                        <option>Canada</option>
+                        <option>Central African Republic</option>
+                        <option>Chad</option>
+                        <option>Chile</option>
+                        <option>China</option>
+                        <option>Colombia</option>
+                        <option>Comoros</option>
+                        <option>Congo (Congo-Brazzaville)</option>
+                        <option>Costa Rica</option>
+                        <option>Croatia</option>
+                        <option>Cuba</option>
+                        <option>Cyprus</option>
+                        <option>Czechia (Czech Republic)</option>
+                        <option>Denmark</option>
+                        <option>Djibouti</option>
+                        <option>Dominica</option>
+                        <option>Dominican Republic</option>
+                        <option>Ecuador</option>
+                        <option>Egypt</option>
+                        <option>El Salvador</option>
+                        <option>Equatorial Guinea</option>
+                        <option>Eritrea</option>
+                        <option>Estonia</option>
+                        <option>Eswatini (fmr. "Swaziland")</option>
+                        <option>Ethiopia</option>
+                        <option>Fiji</option>
+                        <option>Finland</option>
+                        <option>France</option>
+                        <option>Gabon</option>
+                        <option>Gambia</option>
+                        <option>Georgia</option>
+                        <option>Germany</option>
+                        <option>Ghana</option>
+                        <option>Greece</option>
+                        <option>Grenada</option>
+                        <option>Guatemala</option>
+                        <option>Guinea</option>
+                        <option>Guinea-Bissau</option>
+                        <option>Guyana</option>
+                        <option>Haiti</option>
+                        <option>Holy See</option>
+                        <option>Honduras</option>
+                        <option>Hungary</option>
+                        <option>Iceland</option>
+                        <option>India</option>
+                        <option>Indonesia</option>
+                        <option>Iran</option>
+                        <option>Iraq</option>
+                        <option>Ireland</option>
+                        <option>Israel</option>
+                        <option>Italy</option>
+                        <option>Jamaica</option>
+                        <option>Japan</option>
+                        <option>Jordan</option>
+                        <option>Kazakhstan</option>
+                        <option>Kenya</option>
+                        <option>Kiribati</option>
+                        <option>Korea (North)</option>
+                        <option>Korea (South)</option>
+                        <option>Kosovo</option>
+                        <option>Kuwait</option>
+                        <option>Kyrgyzstan</option>
+                        <option>Laos</option>
+                        <option>Latvia</option>
+                        <option>Lebanon</option>
+                        <option>Lesotho</option>
+                        <option>Liberia</option>
+                        <option>Libya</option>
+                        <option>Liechtenstein</option>
+                        <option>Lithuania</option>
+                        <option>Luxembourg</option>
+                        <option>Madagascar</option>
+                        <option>Malawi</option>
+                        <option>Malaysia</option>
+                        <option>Maldives</option>
+                        <option>Mali</option>
+                        <option>Malta</option>
+                        <option>Marshall Islands</option>
+                        <option>Mauritania</option>
+                        <option>Mauritius</option>
+                        <option>Mexico</option>
+                        <option>Micronesia</option>
+                        <option>Moldova</option>
+                        <option>Monaco</option>
+                        <option>Mongolia</option>
+                        <option>Montenegro</option>
+                        <option>Morocco</option>
+                        <option>Mozambique</option>
+                        <option>Myanmar (formerly Burma)</option>
+                        <option>Namibia</option>
+                        <option>Nauru</option>
+                        <option>Nepal</option>
+                        <option>Netherlands</option>
+                        <option>New Zealand</option>
+                        <option>Nicaragua</option>
+                        <option>Niger</option>
+                        <option>Nigeria</option>
+                        <option>North Macedonia</option>
+                        <option>Norway</option>
+                        <option>Oman</option>
+                        <option>Pakistan</option>
+                        <option>Palau</option>
+                        <option>Palestine State</option>
+                        <option>Panama</option>
+                        <option>Papua New Guinea</option>
+                        <option>Paraguay</option>
+                        <option>Peru</option>
+                        <option>Philippines</option>
+                        <option>Poland</option>
+                        <option>Portugal</option>
+                        <option>Qatar</option>
+                        <option>Romania</option>
+                        <option>Russia</option>
+                        <option>Rwanda</option>
+                        <option>Saint Kitts and Nevis</option>
+                        <option>Saint Lucia</option>
+                        <option>Saint Vincent and the Grenadines</option>
+                        <option>Samoa</option>
+                        <option>San Marino</option>
+                        <option>Sao Tome and Principe</option>
+                        <option>Saudi Arabia</option>
+                        <option>Senegal</option>
+                        <option>Serbia</option>
+                        <option>Seychelles</option>
+                        <option>Sierra Leone</option>
+                        <option>Singapore</option>
+                        <option>Slovakia</option>
+                        <option>Slovenia</option>
+                        <option>Solomon Islands</option>
+                        <option>Somalia</option>
+                        <option>South Africa</option>
+                        <option>South Sudan</option>
+                        <option>Spain</option>
+                        <option>Sri Lanka</option>
+                        <option>Sudan</option>
+                        <option>Suriname</option>
+                        <option>Sweden</option>
+                        <option>Switzerland</option>
+                        <option>Syria</option>
+                        <option>Tajikistan</option>
+                        <option>Tanzania</option>
+                        <option>Thailand</option>
+                        <option>Timor-Leste</option>
+                        <option>Togo</option>
+                        <option>Tonga</option>
+                        <option>Trinidad and Tobago</option>
+                        <option>Tunisia</option>
+                        <option>Turkey</option>
+                        <option>Turkmenistan</option>
+                        <option>Tuvalu</option>
+                        <option>Uganda</option>
+                        <option>Ukraine</option>
+                        <option>United Arab Emirates</option>
+                        <option>United Kingdom</option>
+                        <option>United States of America</option>
+                        <option>Uruguay</option>
+                        <option>Uzbekistan</option>
+                        <option>Vanuatu</option>
+                        <option>Venezuela</option>
+                        <option>Vietnam</option>
+                        <option>Yemen</option>
+                        <option>Zambia</option>
+                        <option>Zimbabwe</option>                        
+                    </select>
+                </div>
+                
+                <div class="input-box submit-box">
+                    <input type="button" class="submit" value="Proceed" onclick="slide(2)">
+                </div>
+            </div>
+        </div>
+
+        <div class="register-container" id="slide2" style="display: none;">
+            <div class="top">
+                <header>Valid ID and Address</header>
+            </div>
+            
+            <div class="answer-form-box">
+                <div class="input-box">
+                    <label>Valid ID</label>
+                    <select id="option">
+                        <option disabled selected>Select ID Type</option>
+                        <option>Driver's License</option>
+                        <option>Passport</option>
+                        <option>State-issued Identification Card</option>
+                        <option>Permanent Resident Card (Green Card)</option>
+                        <option>National ID Card</option>
+                        <option>Voter's ID Card</option>
+                        <option>Social Security Card</option>
+                        <option>Tax Identification Number (TIN)</option>
+                        <option>Health Insurance Card</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="input-box">
+                    <input type="text" class="input-field" placeholder="ID Number">
+                </div>
+
+                <div class="input-box">
+                    <label>Residential Address (House No., Street Name, City, State, Zip Code)</label>
+                    <input type="text" class="input-field" placeholder="Street Name">
+                </div>
+
+                <div class="input-box">
+                    <input type="text" class="input-field" placeholder="City">
+                </div>
+
+                <div class="input-box">
+                    <input type="text" class="input-field" placeholder="State/Province">
+                </div>
+
+                <div class="input-box">
+                    <input type="text" class="input-field" placeholder="Postal/ZIP Code">
+                </div>
+
+                <div class="input-box">
+                    <input type="text" class="input-field" placeholder="Complete Address">
+                </div>
+
+                <div class="input-box submit-box">
+                    <input type="button" class="submit" value="Proceed" onclick="slide(3)">
+                </div>
+            </div>
+        </div>
+
+        <div class="register-container" id="slide3" style="display: none;">
+            <div class="top">
+                <header>--</header>
+            </div>
+
+            <div class="answer-form-box">
+                <div class="input-box">
+                    <label>What is your net worth (approximate)?</label>
+                    <select id="option">
+                        <option disabled selected>Select your net worth</option>
+                        <option>Less than 1 million</option>
+                        <option>1-10 million pesos</option>
+                        <option>10-20 million pesos</option>
+                        <option>20 million pesos or more</option>
+                    </select>
+                </div>
+                
+                <div class="input-box">
+                    <label>What is the source of your funds? (Select all that apply)</label><br>
+                    <div id="funds-options">
+                        <input type="checkbox">
+                        <label>Savings/Investments</label><br>
+                        
+                        <input type="checkbox">
+                        <label>Income (e.g. dividends, salary, business income)</label><br>
+                        
+                        <input type="checkbox">
+                        <label>Pension</label><br>
+                        
+                        <input type="checkbox">
+                        <label>Inheritance</label><br>
+                        
+                        <input type="checkbox">
+                        <label>Remittance/Allowances</label><br>
+                        
+                        <input type="checkbox">
+                        <label>Others (please specify):</label><br>
+
+                        <input type="text" placeholder="Please specify"><br>
+                    </div>   
+                </div>
+
+                <div class="input-box">
+                    <label>What is the purpose of your investment?</label>
+                    <select id="option">
+                        <option disabled selected>Select purpose</option>
+                        <option>To prevent capital loss while generating income</option>
+                        <option>To have a regular income source</option>
+                        <option>To generate significant capital appreciation</option>
+                    </select>
+                </div>
+
+                <div class="input-box">
+                    <label>How much do you see yourself investing?</label>
+                    <select id="option">
+                        <option disabled selected>Select investment amount</option>
+                        <option>PHP 1,000 or less</option>
+                        <option>PHP 1,001 - php 50,000</option>
+                        <option>PHP 50,001 - php 100,000</option>
+                        <option>100,001 - php 500,000</option>
+                        <option>500,001 - php 1,000,000</option>
+                        <option>More than PHP 1,000,000</option>
+                    </select>
+                </div>        
+
+                <div class="input-box">
+                    <label>How frequently do you see yourself investing?</label>
+                    <select id="option">
+                        <option disabled selected>Select investment frequency</option> 
+                        <option>Only when I have available cash</option> 
+                        <option>Quarterly</option>      
+                        <option>Monthly</option>
+                        <option>Weekly</option>
+                        <option>More frequently than once a week</option>
+                    </select>
+                </div>      
+
+                <div class="input-box submit-box">
+                    <input type="button" class="submit" value="Proceed" onclick="slide(4)">
+                </div>
+            </div>
+        </div>
+
+        <div class="register-container" id="slide4" style="display: none;">
+            <div class="top">
+                <header>Investment horizon</header>
+            </div>
+
+            <div class="answer-form-box">
+                <div class="input-box">
+                    <label>You are investing for a period of:</label>
+                    <div id="option">
+                        <input type="radio">
+                        <label>Up to 2 years</label><br>
+                        <input type="radio">
+                        <label>3-5 years</label><br>
+                        <input type="radio">
+                        <label>5-7 years</label><br>
+                        <input type="radio">
+                        <label>7 years and up</label><br>
+                    </div>
+                </div>
+            </div>
+
+                <div class="input-box submit-box">
+                    <input type="button" class="submit" value="Proceed" onclick="slide(5)">
+                </div>
+            </div>
+        </div>
+
+        <div class="register-container" id="slide5" style="display: none;">
+            <div class="top">
+                <header>Risk scenario</header>
+            </div>
+
+            <div class="answer-form-box">
+                <div class="input-box">
+                    <label>How much drop/loss in the value of your investment can you accept?</label>
+                    <div id="option">
+                        <input type="radio">
+                        <label>0%</label><br>
+                        <input type="radio">
+                        <label>Up to 10%</label><br>
+                        <input type="radio">
+                        <label>Up to 15%</label><br>
+                        <input type="radio">
+                        <label>More than 15%</label>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="input-box submit-box">
+                <input type="button" class="submit" value="Proceed" onclick="slide(6)">
+            </div>
+        </div>
+    </div>
+
+            <div class="register-container" id="slide6" style="display: none;">
+                <div class="top">
+                    <header>Investment Principle</header>
+                </div>
+    
+                <div class="answer-form-box">
+                    <div class="input-box">
+                        <label>For this investment, you are:</label>
+                        <select id="option">
+                            <option disabled selected>Select your risk tolerance level</option>
+                            <option>Willing to accept low to no risk for general stability of your money</option>
+                            <option>Willing to accept moderate risk in return for some growth opportunity</option>
+                            <option>Willing to accept high risk for potentially higher return</option>
+                        </select>
+                    </div>
+
+                <div class="input-box">
+                    <label>How knowledgeable are you as an investor?</label>
+                    <select id="option">
+                        <option disabled selected>Select your level of investment knowledge</option>
+                        <option>I am a new or novice investor</option>
+                        <option>I have some knowledge about investing</option>
+                        <option>I am generally knowledgeable about investing</option>
+                        <option>I am very knowledgeable about investing</option>
+                    </select>
+                </div>
+
+                <div class="input-box">
+                    <label>Which of the following have you invested in?</label>
+                    <select id="option">
+                        <option disabled selected>Select the investments you have made</option>
+                        <option>Cash and deposit products (e.g. time deposit, SDA)</option>
+                        <option>Government securities or corporate fixed income securities (e.g. T-bills, Retail Treasury Bonds, corporate bonds, commercial papers)</option>
+                        <option>Stocks</option>
+                        <option>Mutual funds or UITFs</option>
+                        <option>Insurance products (including variable unit linked products and pre-need)</option>
+                        <option>Offshore funds (including ETFs, REITs)</option>
+                        <option>Structured financial products</option>
+                        <option>Commodities</option>
+                        <option>Real estate</option>
+                    </select>
+                </div>
+
+                <div class="input-box">
+                    <label>Do you have a regular liquidity requirement?</label>
+                    <select id="option">
+                        <option disabled selected>Select</option>
+                        <option>Yes, I will be regularly withdrawing from my investment</option>
+                        <option>I have other liquidity sources and will not be withdrawing from my investment</option>
+
+                <div class="input-box">
+                    <input type="checkbox">
+                    <label>I am a U.S person</label>
+                </div>
+
+                <div class="input-box submit-box">
+                    <input type="button" class="submit" value="Proceed" onclick="slide(7)">
+                </div>
+            </div>
+        </div>
+
+        <div class="register-container" id="slide7" style="display: none;">
+            <div class="top">
+                <header>Review Answers</header>
+            </div>
+
+            <div class="answer-form-box">
+                <p>All answers provided will be displayed here for review before submission.</p>
+                <div class="input-box submit-box">
+                    <input type="button" class="submit" value="Submit">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function login() {
+            document.getElementById('login').style.display = 'block';
+            document.getElementById('register').style.display = 'none';
+            hideAllSlides();
+        }
+
+        function register() {
+            document.getElementById('register').style.display = 'block';
+            document.getElementById('login').style.display = 'none';
+            hideAllSlides();
+        }
+
+        function slide(slideNumber) {
+            const slides = document.querySelectorAll('.register-container');
+            slides.forEach(slide => slide.style.display = 'none');
+            document.getElementById('slide' + slideNumber).style.display = 'block';
+        }
+
+        function hideAllSlides() {
+            const slides = document.querySelectorAll('.register-container[id^="slide"]');
+            slides.forEach(slide => slide.style.display = 'none');
+        }
+
+        showLogin();
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+CREATE TABLE newsletter_signup (
+	id INT PRIMARY KEY AUTO_INCREMENT,
+	email VARCHAR(100) NOT NULL UNIQUE
+);
+
+
+CREATE TABLE webvisitor (
+	webvisitor_id INT PRIMARY KEY AUTO_INCREMENT,
+	name VARCHAR(100) NOT NULL,
+   	email VARCHAR(100) NOT NULL UNIQUE,
+	first_creation TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE webvisitor_suggestions (
+    suggestion_id INT PRIMARY KEY AUTO_INCREMENT,
+    webvisitor_id INT NOT NULL,
+    comments VARCHAR(1000) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (webvisitor_id) REFERENCES webvisitor(webvisitor_id)
+);

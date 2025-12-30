@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <title>Sign Up | VentureVista Analytics</title>
+        <link rel="stylesheet" href="/styles.css">
+
+    </head>
+
+    <body>
+        <div id="VVAPop" onclick="closeModal()">
+            <div id="PopMessage">
+                <h2>You are now entering VentureVista's Dashboard 📈</h2>
+                <small>The User Dashboard provides an overview of your investment profile,
+                    performance, and personalized recommendations, along with quick access to
+                    transactions, settings, and support.</small><br><br>
+            </div>
+        </div>
+
+        <script>
+            function closeModal() {
+                document.getElementById('VVAPop').style.display = 'none';
+            }
+        </script>
+
+        <header>
+            <a href="/Home Page/VVAnalytics_Homepage.html">
+                <h2 class="companyname">VentureVista Analytics <small class="subtitle">DASHBOARD</small></h2>
+            </a>
+            
+            <nav>
+                <a href="/Home Page/VVAnalytics_Homepage.html">Home</a>
+                <a href="/Contacts Page/VVAnalytics_Contacts.html">Contacts</a>
+
+                <div class="dropdown">
+                    <a href="#FAQs">FAQs <span class="arrow">&#9660;</span></a>
+                    <li class="dropdown-options">
+                        <a href="/FAQs Pages/VVAnalytics_FAQs_1.html">What is VentureVista?</a>
+                        <a href="/FAQs Pages/VVAnalytics_FAQs_2.html">Services Offered</a>
+                        <a href="/FAQs Pages/VVAnalytics_FAQs_3.html">Terms and Conditions</a>
+                    </li>
+                </div>
+
+                <a href="/Login_Signup Page/VVAnalytics_LogIn.html">
+                    <button class="signup">Log In</button>
+                </a>
+                <a href="/Dashboard/VVAnalytics_Dashboard.html" class="profile">
+                    <img src="/_img/blank-profile.webp" class="blank-profile">
+                </a>
+                <a href="/Home Page/VVAnalytics_Homepage.html"><b>vvanalytics.org.ph</b></a>
+            </nav>
+        </header>
+    </body>
+</html>
